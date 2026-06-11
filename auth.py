@@ -26,7 +26,7 @@ def hash_password(plain: str) -> str:
     return pwd_context.hash(plain)
 
 
-def verify_password(plain: str, hashed: str) -> bool:
+def verify_password (plain: str, hashed: str) -> bool:
     return pwd_context.verify(plain, hashed)
 
 
