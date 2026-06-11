@@ -11,3 +11,4 @@ python-multipart
 cloudinary
 httpx
 python-dotenv
+gunicorn
