@@ -57,8 +57,8 @@ database.py    → database connection setup
 1. Clone the project
 
 ```bash
-git clone https://github.com/your-username/your-repo.git
-cd your-repo
+git clone [https://github.com/your-username/your-repo.git](https://github.com/KdanTechnies/FastAPI-JWT-Auth-User-Item-API)
+cd FastAPI-JWT-Auth-User-Item-API
 ```
 
 2. Create a virtual environment
